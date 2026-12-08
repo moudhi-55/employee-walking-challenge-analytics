@@ -13,8 +13,14 @@ def load_data():
     return pd.read_csv("employee_walking_data.csv")
 
 df = load_data()
-df["date"] = pd.to_datetime(df["date"])
+df = df.rename(columns={
+    "date": "Date",
+    "daily_steps": "Steps",
+    "department": "Department",
+    "employee_id": "Employee_ID"
+})
 
+df["Date"] = pd.to_datetime(df["Date"])
 st.title("🚶 Employee Walking Challenge")
 st.subheader("November 2026 | Interactive Dashboard")
 
