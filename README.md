@@ -9,4 +9,4 @@ The project uses Python to evaluate walking performance, track daily goal achiev
 Objective: Transform employee activity data into meaningful insights that support performance evaluation and data-driven decision-making.
 ## Live Dashboard
 
-[Open Employee Walking Challenge Dashboard](https://moudhi-55-employee-walking-challenge-analytics-app-ggueaj.streamlit.app/)
+file:///C:/Users/dell/Downloads/walking_challenge_simple_dashboard%20(2).html
