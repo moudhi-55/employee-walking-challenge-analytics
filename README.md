@@ -1,4 +1,5 @@
 Employee Walking Challenge Analytics
+
 November 2026
 Project Overview
 This project analyzes a 30-day employee walking challenge involving 50 employees across five departments.
