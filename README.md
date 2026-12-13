@@ -10,7 +10,7 @@ The goal is to track walking activity, monitor daily step targets, compare depar
 
 ## Interactive Dashboard
 
-[Explore the Dashboard](./Walking%20Challenge%20Dashboard.html)
+[[Explore the Dashboard](./Walking%20Challenge%20Dashboard.html)](https://moudhi-55.github.io/employee-walking-challenge-analytics/)
 
 The dashboard includes:
 - Daily average steps compared with the 7,000-step target.
