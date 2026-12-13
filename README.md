@@ -9,8 +9,7 @@ This project analyzes a 30-day employee walking challenge involving 50 employees
 The goal is to track walking activity, monitor daily step targets, compare department performance, and identify the most active participants.
 
 ## Interactive Dashboard
-[Explore the Interactive Dashboard](https://moudhi-55.github.io/employee-walking-challenge-analytics/Walking%20Challenge%20Dashboard.html)
-
+[Explore the Interactive Dashboard](https://moudhi-55.github.io/employee-walking-challenge-analytics/Employee_Walking_Challenge_Performance_Dashboard.html)
 The dashboard includes:
 - Daily average steps compared with the 7,000-step target.
 - Walking performance by department.
