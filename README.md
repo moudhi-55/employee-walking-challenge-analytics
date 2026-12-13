@@ -45,13 +45,6 @@ The project uses simulated data created for learning and analysis purposes.
 
 Python · Pandas · NumPy · Matplotlib · Plotly · Streamlit · Google Colab · GitHub
 
-## Project Files
-
-- `Final_Project_Notebook.ipynb` – Data analysis and preparation.
-- `employee_walking_data.csv` – Project dataset.
-- `app.py` – Streamlit dashboard.
-- `Walking Challenge Dashboard.html` – Interactive HTML dashboard.
-- `requirements.txt` – Project dependencies.
 
 ## Conclusion
 
